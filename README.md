@@ -28,4 +28,4 @@ Funding rate arbitrage is a market-neutral strategy that aims to capture periodi
 To get started with the bot, please visit the releases page to download the latest stable version and review the setup instructions:
 
 [📥 Download dYdX-v4-Funding-Arb-Bot Releases](../../releases)
-                               
+                                
